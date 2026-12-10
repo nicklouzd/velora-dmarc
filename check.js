@@ -258,7 +258,7 @@ if (typeof document !== 'undefined') {
           '<li>Numbered, dated and reproducible — every finding can be re-checked from public DNS in under a minute</li>' +
           '</ul>' +
           '<p><strong>US$29 — 100% credited toward the fix.</strong> If you order the US$149 Setup Pack afterwards, the $29 comes off in full: you pay US$120 more, not US$149.</p>' +
-          '<a class="button" href="https://www.paypal.com/ncp/payment/46QHLB3FYQ2GS">Get the full diagnosis &amp; fix preview — US$29</a>' +
+          '<a class="button" href="https://www.paypal.com/ncp/payment/NW65DZGHZHBC2">Get the full diagnosis &amp; fix preview — US$29</a>' +
           '<p class="fineprint">Delivered as a PDF report by email within one business day. We never ask for access to your DNS or mailbox. Correct records stop others from spoofing your domain; no report can guarantee inbox placement, and we don\'t claim otherwise.</p>' +
           '</div>';
       }).catch(function (e) {
