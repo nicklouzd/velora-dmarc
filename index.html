@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMARC Fix Pack — US$149 flat, files only, no access needed | Velora Up</title>
+<meta name="description" content="Anyone can send email pretending to be your domain. We read your public SPF, DKIM and DMARC records, hand you the exact fixes as paste-ready files, and ramp your domain to p=reject in 30 days. US$149 flat per domain. No passwords, no DNS access, no mailbox access — ever.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="logo">Velora <span>Up</span></div>
+    <nav>
+      <a href="#check">Free check</a>
+      <a href="#what">What we check</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#pricing">US$149 pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Anyone can send email pretending to be your business.</h1>
+    <p class="lede">If your domain has no enforced DMARC policy, forged invoices can go out in your name today — and your real quotes and invoices can land in your customers' spam folders. We read your public records, hand you the exact fixes as paste-ready files, and walk your domain to <strong>p=reject</strong> in 30 days. <strong>Zero passwords. Zero DNS access. Files only.</strong></p>
+    <div class="cta-row">
+      <a class="button" href="#check">Run the free check</a>
+      <a class="button secondary" href="mailto:admin@veloraup.com?subject=DMARC%20fix%20for%20my%20domain">Get my free before report</a>
+    </div>
+  </div>
+</div>
+
+<section id="check">
+  <div class="wrap">
+    <h2>Free check: read your own records right now</h2>
+    <p class="intro">Enter your domain. The check runs in your browser against public DNS (Google DNS-over-HTTPS) — nothing is sent to us, and nothing is stored. It is the same read our paid before report starts from.</p>
+    <div class="checker">
+      <form id="check-form">
+        <input type="text" id="check-domain" placeholder="yourbusiness.com" autocomplete="off" spellcheck="false" aria-label="Domain to check">
+        <button class="button" type="submit" id="check-button">Check my domain</button>
+      </form>
+      <p id="check-status" role="status"></p>
+      <div id="check-results"></div>
+      <p class="fineprint">Free, instant, no email required. DKIM can only be checked against common selectors — a custom selector will not show up here (the paid report identifies every sender and its selector).</p>
+    </div>
+  </div>
+</section>
+
+<section id="what">
+  <div class="wrap">
+    <h2>What we check — in plain words</h2>
+    <p class="intro">Three public records decide whether email claiming to be from your domain is trusted, junked, or refused. Most small businesses have at least one of them missing or wrong.</p>
+    <div class="grid">
+      <div class="card">
+        <p class="tag">SPF</p>
+        <h3>Who is allowed to send</h3>
+        <p>SPF is the public list of servers permitted to send your mail — your mailbox provider (Google Workspace, Microsoft 365), your newsletter tool, your invoicing app. If a real sender is missing from the list, its mail fails checks. If the record needs more than 10 DNS lookups, it can fail at random.</p>
+      </div>
+      <div class="card">
+        <p class="tag">DKIM</p>
+        <h3>Proof the mail is really yours</h3>
+        <p>DKIM signs outgoing mail with a key receivers can verify against your domain. If a tool sends for you without signing — newsletters and invoices are the usual suspects — its mail is indistinguishable from a forgery.</p>
+      </div>
+      <div class="card">
+        <p class="tag">DMARC</p>
+        <h3>What happens to forgeries</h3>
+        <p>DMARC tells receivers what to do with mail that fails: nothing (<em>p=none</em>, monitoring only), spam folder (<em>p=quarantine</em>), or refuse it (<em>p=reject</em>). It also collects the reports that show you who is sending as you — including people you never authorised.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="evidence">
+  <div class="wrap">
+    <h2>Evidence, not promises</h2>
+    <p class="intro">We are a new service, so this page carries no client logos and no borrowed case studies. What we can show you is a seed test we ran on our own domains — and the free checker above, so you can run the same read on yours.</p>
+    <div class="evidence">
+      <h3>Our own seed test: two brand-new domains, set up by the book</h3>
+      <p>We set up email on two domains we own (Zoho Mail), published SPF, DKIM and DMARC, verified every record with an independent DNS lookup, and sent test mail to our own inboxes:</p>
+      <table>
+        <tr><th>Destination</th><th>Result</th><th>Authentication</th></tr>
+        <tr><td>Gmail</td><td class="pass">Inbox</td><td>SPF pass · DKIM pass · DMARC pass</td></tr>
+        <tr><td>Outlook.com</td><td class="junk">Junk folder</td><td>SPF pass · DKIM pass · DMARC pass</td></tr>
+      </table>
+      <p>Same records, same messages. Outlook junked the mail anyway — not an authentication failure, but a reputation one: Microsoft does not trust domains with no history yet. That is the honest picture. Authentication is what stops your domain being spoofed and is a requirement the big mailbox providers enforce; it cannot, by itself, buy inbox placement for a brand-new domain. Anyone who promises you "0% spam folder" on a new domain is selling you a story. (It is also why our own domains are still at p=none in the checker above — we are on the same ramp we sell.)</p>
+    </div>
+  </div>
+</section>
+
+<section id="deliverables">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="intro">Files, not access. Everything is read from public DNS and your answers about which tools send your mail. You publish every record yourself, in your own DNS, and keep full control.</p>
+    <ul class="clean">
+      <li><strong>Before report (free).</strong> The current state of your MX, SPF, DKIM and DMARC records, every sending service we can identify, and the findings ranked by risk — so you can see exactly what is wrong before paying anything.</li>
+      <li><strong>Paste-ready records pack.</strong> Zero guesswork: the exact SPF, DKIM and DMARC records to publish, each given as name + type + value, ready to paste. The SPF lookup count is computed and printed next to the record (limit: 10).</li>
+      <li><strong>30-day ramp plan.</strong> DMARC starts at p=none with reports coming to an address you control, steps to quarantine, then reject — only on the plan's dates, and only for senders shown passing, so enforcement never blocks your real mail.</li>
+      <li><strong>After report (day 30).</strong> Record state re-read from public DNS, pass rates per sender from your aggregate reports, remaining failures named with the fix for each. Yours whether or not you ever buy anything else from us.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <div class="price-box">
+      <p class="price">US$149 <small>flat per domain — up to 5 sending services included</small></p>
+      <p style="color:var(--muted); margin:10px 0 0;">No hourly billing, no monitoring contract, no upsell at the end. You pay nothing until you have seen the free before report and said yes.</p>
+      <div class="pay-steps">
+        <div><strong>US$0</strong>Free before report — see exactly what is wrong first.</div>
+        <div><strong>US$75</strong>Deposit, only after you confirm. We build your records pack and ramp plan.</div>
+        <div><strong>US$74</strong>Balance, on delivery of the pack. The day-30 after report is included.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>Run the check, email us</h3>
+        <p>Run the free check above, then email <a href="mailto:admin@veloraup.com">admin@veloraup.com</a> with your domain and the tools that send your mail (mailbox, newsletters, invoicing — for example Google Workspace, Mailchimp, Xero). No credentials — just names.</p>
+      </div>
+      <div class="step">
+        <h3>Get the free before report</h3>
+        <p>Within 2 business days you receive the before report: your records as they stand, your sender inventory, findings ranked. If everything is already fine, the report says so and you pay nothing.</p>
+      </div>
+      <div class="step">
+        <h3>Confirm, deposit, receive the pack</h3>
+        <p>Say yes and pay the US$75 deposit. We deliver the paste-ready records pack and your 30-day ramp plan as files. You publish each record in your own DNS — we never log in anywhere.</p>
+      </div>
+      <div class="step">
+        <h3>Balance on delivery, after report at day 30</h3>
+        <p>The US$74 balance is due when the pack lands. At day 30 we re-read your records and your aggregate reports and send the after report — enforcement state, pass rates, and any remaining fix, named.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <details>
+      <summary>Do you need my password, DNS login, or mailbox access?</summary>
+      <p>No — never, at any step. We work from public DNS records and the list of sending services you give us. Every record is delivered as a file and published by you, in your own DNS account. If anyone offering this service asks for your registrar or mailbox password, that is a reason to walk away.</p>
+    </details>
+    <details>
+      <summary>How fast is it?</summary>
+      <p>The free before report arrives within 2 business days of your email. The before report states the delivery date for your records pack; the ramp itself runs on a fixed 30-day calendar (monitor, fix, quarantine, reject) so enforcement never outruns your real senders.</p>
+    </details>
+    <details>
+      <summary>Will this guarantee my email lands in the inbox?</summary>
+      <p>No, and we will not pretend otherwise. Correct authentication stops your domain being spoofed and is enforced as a requirement by the major mailbox providers — but placement also depends on your domain's history, content, and sending behaviour. Our own seed test (above) shows perfectly authenticated mail from a brand-new domain landing in Outlook's junk folder. What we sell is the records done right and the enforcement ramp done safely — not placement promises.</p>
+    </details>
+    <details>
+      <summary>What if one of my tools is sending without authorisation?</summary>
+      <p>That is the most common finding, and it is exactly what the before report is for: unauthorised senders are named before any enforcement is published, and the pack includes the fix for each one (the vendor's SPF include or DKIM records, copied from your own vendor admin screen). Enforcement dates in the ramp only apply to senders shown passing.</p>
+    </details>
+    <details>
+      <summary>Why is the before report free?</summary>
+      <p>Because it is read from public DNS — the same read the checker above starts from, done thoroughly by a human. It costs us little, and it means you never pay to find out whether you have a problem. If the report says your records are already correct, you pay nothing and keep the report.</p>
+    </details>
+    <details>
+      <summary>I have more than one domain. How does pricing work?</summary>
+      <p>US$149 is per domain, for up to 5 sending services on that domain. Running several domains? Email us the list and we will confirm the scope and the total in writing before you pay anything.</p>
+    </details>
+    <details>
+      <summary>What do you not do?</summary>
+      <p>Inbox-placement guarantees, blocklist removal, list cleaning, mailbox migration, and BIMI/logo trademark work are out of scope. This is an authentication records service: SPF, DKIM, DMARC, reports.</p>
+    </details>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <h2>Stop guessing. See exactly what's broken — free.</h2>
+    <p class="intro">Run the check, then email us your domain. The before report is free, arrives within 2 business days, and shows you exactly what is wrong — before you pay a cent.</p>
+    <div class="cta-row">
+      <a class="button" href="#check">Run the free check</a>
+      <a class="button secondary" href="mailto:admin@veloraup.com?subject=DMARC%20fix%20for%20my%20domain&body=Hi%2C%20please%20send%20the%20free%20before%20report.%0A%0ADomain%3A%20%0ASending%20services%20(mailbox%20%2F%20newsletters%20%2F%20invoicing)%3A%20">Email to order: admin@veloraup.com</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Velora Up</strong> — DMARC fix pack. Contact: <a href="mailto:admin@veloraup.com">admin@veloraup.com</a>. Files-only service: we never request or accept DNS, registrar, or mailbox credentials.</p>
+  </div>
+</footer>
+
+<script src="check.js"></script>
+</body>
+</html>

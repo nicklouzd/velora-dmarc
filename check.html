@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free SPF, DKIM &amp; DMARC Check | Velora Up</title>
+<meta name="description" content="Free instant check of any domain's SPF, DKIM and DMARC records, read live from public DNS in your browser. See whether your domain can be spoofed — then fix it for US$149 flat, files only, no access needed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="logo">Velora <span>Up</span></div>
+    <nav>
+      <a href="index.html">The fix pack</a>
+      <a href="index.html#evidence">Evidence</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Can your domain be spoofed? Check in 5 seconds.</h1>
+    <p class="lede">This free check reads your domain's public SPF, DKIM and DMARC records — the same records that decide whether email claiming to be from you is trusted, junked, or refused. It runs entirely in your browser against Google's public DNS. Nothing is sent to us and nothing is stored.</p>
+  </div>
+</div>
+
+<section id="check" style="border-top:0; padding-top:0;">
+  <div class="wrap">
+    <div class="checker" style="margin-top:0;">
+      <form id="check-form">
+        <input type="text" id="check-domain" placeholder="yourbusiness.com" autocomplete="off" spellcheck="false" aria-label="Domain to check">
+        <button class="button" type="submit" id="check-button">Check my domain</button>
+      </form>
+      <p id="check-status" role="status"></p>
+      <div id="check-results"></div>
+      <p class="fineprint">Free, instant, no email required. Ratings: DMARC p=reject = enforced (green); p=quarantine or p=none = forged mail still delivered (yellow); no record = anyone can send as you (red). SPF -all = strict (green); ~all = softfail (yellow); ?all / +all / missing = weak or dangerous (red). DKIM is checked against common selectors only (default, google, selector1, selector2, zmail, k1, s1, mail) — a provider using a custom selector will not show up here, which is why the result says "no key found", never "no key exists".</p>
+    </div>
+
+    <h2 style="margin-top:36px;">What happens next</h2>
+    <p class="intro">If the check shows yellow or red, the fix is a records job, not a platform migration: identify every service that sends your mail, correct the SPF record (within the 10-lookup limit), publish the missing DKIM keys, and ramp DMARC from p=none to p=reject over 30 days so enforcement never blocks your real mail. That is exactly what our fix pack does — <a href="index.html#deliverables">before report, paste-ready records, 30-day ramp plan, after report</a> — for <a href="index.html#pricing">US$149 flat per domain</a>, files only. You publish every record yourself; we never ask for a password or DNS access.</p>
+    <div class="cta-row">
+      <a class="button" href="mailto:admin@veloraup.com?subject=DMARC%20fix%20for%20my%20domain&body=Hi%2C%20please%20send%20the%20free%20before%20report.%0A%0ADomain%3A%20%0ASending%20services%20(mailbox%20%2F%20newsletters%20%2F%20invoicing)%3A%20">Get the free before report</a>
+      <a class="button secondary" href="index.html">See the full offer</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Velora Up</strong> — DMARC fix pack. Contact: <a href="mailto:admin@veloraup.com">admin@veloraup.com</a>. Files-only service: we never request or accept DNS, registrar, or mailbox credentials.</p>
+  </div>
+</footer>
+
+<script src="check.js"></script>
+</body>
+</html>
