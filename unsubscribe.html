@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unsubscribe — Velora Up</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">VELORA UP</div>
+  <div class="tagline">Email Security Services</div>
+</header>
+<main>
+  <h1>Unsubscribe</h1>
+  <p>If you received a domain security notice from us and don't want to hear from us again, enter the email address we contacted and confirm. We will add it to our do-not-contact list and you will not receive further emails from Velora Up.</p>
+  <label for="addr">Email address to remove</label>
+  <input id="addr" type="email" placeholder="you@yourbusiness.com" autocomplete="email">
+  <button id="go" type="button">Confirm unsubscribe</button>
+  <p id="msg" class="note"></p>
+  <p class="note">Prefer email? Just reply "no" to any email from us, or write to reports@getveloraup.com with the subject "Unsubscribe".</p>
+</main>
+<footer>
+  <p>Velora Up — independent email security service. Not affiliated with your domain registrar or email provider.</p>
+</footer>
+<script>
+document.getElementById('go').addEventListener('click', function () {
+  var addr = document.getElementById('addr').value.trim();
+  var msg = document.getElementById('msg');
+  if (!addr || addr.indexOf('@') < 1) { msg.textContent = 'Please enter a valid email address.'; return; }
+  var link = 'mailto:reports@getveloraup.com?subject=' + encodeURIComponent('Unsubscribe') +
+    '&body=' + encodeURIComponent('Please remove this email address from all Velora Up mailing lists: ' + addr);
+  window.location.href = link;
+  msg.textContent = 'Your email app should now open with the request ready to send. Once we receive it, the address is added to our do-not-contact list.';
+});
+</script>
+</body>
+</html>
