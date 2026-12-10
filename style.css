@@ -86,6 +86,15 @@ section p.intro { color: var(--muted); max-width: 720px; }
 .cta-box { background: #eef4fb; border: 1px solid #c9dcf2; border-radius: var(--radius); padding: 20px; margin-top: 6px; }
 .cta-box p { margin: 0 0 12px; }
 
+/* $29 report upsell */
+.upsell { background: #fff; border: 2px solid var(--accent); border-radius: var(--radius); padding: 22px; margin-top: 16px; }
+.upsell .tag { font-weight: 700; color: var(--accent); font-size: 14px; text-transform: uppercase; letter-spacing: .6px; margin: 0 0 8px; }
+.upsell h3 { font-size: 20px; margin: 0 0 10px; }
+.upsell p { margin: 0 0 12px; }
+.upsell ul { margin: 0 0 14px; padding-left: 20px; color: var(--muted); font-size: 15.5px; }
+.upsell ul li { margin: 4px 0; }
+.upsell .fineprint { color: var(--muted); font-size: 13.5px; margin: 12px 0 0; }
+
 /* lists, steps, faq */
 ul.clean { list-style: none; padding: 0; margin: 16px 0 0; }
 ul.clean li { padding: 10px 0 10px 30px; position: relative; border-bottom: 1px solid var(--line); }
